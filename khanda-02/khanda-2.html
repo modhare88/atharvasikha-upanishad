@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Khaṇḍa 2 — Atharvaśikhā Upaniṣad: “देवाश्चेति संधत्तां सर्वेभ्यो दुःखभयेभ्यः संतारयतीति तारणात्तारः । सर्वे देवाः संविशन्तीति विष्णुः…” — English and Marathi translation, word-by-word analysis and commentary. Atharvaśikhā Upaniṣad Study.">
+<title>Khaṇḍa 2 — Atharvaśikhā Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Atharvaśikhā Upaniṣad Study</span><span class="bl-mr lang-mr">अथर्वशिखा उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Atharvaśikhā</span><span class="bl-mr lang-mr">अथर्वशिखा</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Khaṇḍa 2 — The Turya-Oṃkāra: Tāra, Viṣṇu, Brahmā, the Self-Luminous, Mahādeva</span><span class="bl-mr lang-mr">खंड 2 — तुर्य-ओंकार: तार, विष्णू, ब्रह्मा, स्वयंप्रकाश, महादेव</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Khaṇḍa 2</span><span class="bl-mr lang-mr">खण्ड 2</span></span>
+</div>
+<h1><span class="bl-en lang-en">Khaṇḍa 2</span><span class="bl-mr lang-mr">खण्ड 2</span></h1>
+<p class="meta"><span class="bl-en lang-en">द्वितीयः खण्डः — तारो विष्णुर्ब्रह्मा प्रकाशो व्यापी महादेवश्च · Khaṇḍa 2 of 3</span><span class="bl-mr lang-mr">द्वितीयः खण्डः — तारो विष्णुर्ब्रह्मा प्रकाशो व्यापी महादेवश्च · खण्ड 2 / 3</span></p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">अथर्वा</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Atharvan (continuing his answer; no renewed frame)</span></span><span class="chandas"><span class="lang-mr">गद्य &mdash; 5 वाक्ये</span><span class="lang-sep"> &middot; </span><span class="lang-en">Form &middot; gadya (prose) &mdash; 5 sentences</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">देवाश्चेति संधत्तां सर्वेभ्यो दुःखभयेभ्यः संतारयतीति तारणात्तारः । सर्वे देवाः संविशन्तीति विष्णुः । सर्वाणि बृहयतीति ब्रह्मा । सर्वेभ्योऽन्तस्थानेभ्यो ध्येयेभ्यः प्रदीपवत्प्रकाशयतीति प्रकाशः । प्रकाशेभ्यः सदोमित्यन्तः शरीरे विद्युद्वद्द्योतयति मुहुर्मुहुरिति विद्युद्वत्प्रतीयाद्दिशं दिशं भित्त्वा सर्वांल्लोकान्व्याप्नोति व्यापयतीति व्यापनाद्व्यापी महादेवः ॥</div>
+  <div class="verse-iast">devāśceti saṃdhattāṃ sarvebhyo duḥkhabhayebhyaḥ saṃtārayatīti tāraṇāttāraḥ | sarve devāḥ saṃviśantīti viṣṇuḥ | sarvāṇi bṛhayatīti brahmā | sarvebhyo&#x27;ntasthānebhyo dhyeyebhyaḥ pradīpavatprakāśayatīti prakāśaḥ | prakāśebhyaḥ sadomityantaḥ śarīre vidyudvaddyotayati muhurmuhuriti vidyudvatpratīyāddiśaṃ diśaṃ bhittvā sarvāṃllokānvyāpnoti vyāpayatīti vyāpanādvyāpī mahādevaḥ ||</div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">सन्धिविग्रह · sandhi-vigraha (word by word)</span><span class="bl-mr lang-mr">सन्धिविग्रह · संधी सोडवून शब्दशः</span></div><div class="deva">2.1 देवाः च इति संधत्ताम् सर्वेभ्यः दुःख-भयेभ्यः संतारयति इति तारणात् तारः । 2.2 सर्वे देवाः संविशन्ति इति विष्णुः । 2.3 सर्वाणि बृहयति इति ब्रह्मा । 2.4 सर्वेभ्यः अन्तः-स्थानेभ्यः ध्येयेभ्यः प्रदीप-वत् प्रकाशयति इति प्रकाशः । 2.5 प्रकाशेभ्यः सदा ओं इति अन्तः शरीरे विद्युद्-वत् द्योतयति मुहुर्-मुहुः इति विद्युद्-वत् प्रतीयात् दिशम् दिशम् भित्त्वा सर्वान् लोकान् व्याप्नोति व्यापयति इति व्यापनात् व्यापी महादेवः ॥</div><div class="vig-iast">2.1 devāḥ ca iti saṃdhattām sarvebhyaḥ duḥkha-bhayebhyaḥ saṃtārayati iti tāraṇāt tāraḥ | 2.2 sarve devāḥ saṃviśanti iti viṣṇuḥ | 2.3 sarvāṇi bṛhayati iti brahmā | 2.4 sarvebhyaḥ antaḥ-sthānebhyaḥ dhyeyebhyaḥ pradīpa-vat prakāśayati iti prakāśaḥ | 2.5 prakāśebhyaḥ sadā oṃ iti antaḥ śarīre vidyud-vat dyotayati muhur-muhuḥ iti vidyud-vat pratīyāt diśam diśam bhittvā sarvān lokān vyāpnoti vyāpayati iti vyāpanāt vyāpī mahādevaḥ ||</div></div>
+  <div class="verse-vigraha"><div class="lbl"><span class="bl-en lang-en">अन्वय · anvaya (prose order)</span><span class="bl-mr lang-mr">अन्वय · गद्य क्रम</span></div><div class="deva">देवाः च संधत्ताम् इति । सर्वेभ्यः दुःख-भयेभ्यः संतारयति इति तारणात् तारः । सर्वे देवाः संविशन्ति इति विष्णुः । सर्वाणि बृहयति इति ब्रह्मा । सर्वेभ्यः अन्तः-स्थानेभ्यः ध्येयेभ्यः प्रदीप-वत् प्रकाशयति इति प्रकाशः । प्रकाशेभ्यः सदा ओं इति अन्तः शरीरे विद्युद्-वत् द्योतयति मुहुर्-मुहुः इति । विद्युद्-वत् प्रतीयात् दिशम् दिशम् भित्त्वा सर्वान् लोकान् व्याप्नोति व्यापयति इति व्यापनात् व्यापी महादेवः ।</div><div class="vig-iast">devāḥ ca saṃdhattām iti | sarvebhyaḥ duḥkha-bhayebhyaḥ saṃtārayati iti tāraṇāt tāraḥ | sarve devāḥ saṃviśanti iti viṣṇuḥ | sarvāṇi bṛhayati iti brahmā | sarvebhyaḥ antaḥ-sthānebhyaḥ dhyeyebhyaḥ pradīpa-vat prakāśayati iti prakāśaḥ | prakāśebhyaḥ sadā oṃ iti antaḥ śarīre vidyud-vat dyotayati muhur-muhuḥ iti | vidyud-vat pratīyāt diśam diśam bhittvā sarvān lokān vyāpnoti vyāpayati iti vyāpanāt vyāpī mahādevaḥ |</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>And the gods resolved thus: “Because it ferries [beings] across from all sorrows and fears, from that ferrying across it is Tāra. Because all the gods enter into it, it is Viṣṇu. Because it makes all things grow, it is Brahmā. Because it illumines, like a lamp, all the objects of meditation stationed within, it is Prakāśa, the Luminous. Because for the shining ones it ever flashes within the body as ‘Om’, again and again, like lightning — and, appearing like lightning, having pierced quarter after quarter, it pervades all worlds and makes them pervaded — from that pervasion it is the All-pervading, Mahādeva.”</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आणि देवांनी असा निश्चय केला: “ते सर्व दुःखांपासून आणि भयांपासून पार करत असल्यामुळे, त्या पार करण्यावरून ते ‘तार’ आहे. सर्व देव त्यात प्रवेश करत असल्यामुळे ते ‘विष्णू’ आहे. ते सर्व गोष्टींना वाढवत असल्यामुळे ते ‘ब्रह्मा’ आहे. ते आत वसलेल्या सर्व ध्येयांना दिव्याप्रमाणे प्रकाशित करत असल्यामुळे ते ‘प्रकाश’ आहे. ते प्रकाशमानांसाठी शरीरात सदा ‘ओं’ म्हणून पुन्हा पुन्हा विजेप्रमाणे चमकत असल्यामुळे — आणि विजेप्रमाणे प्रकट होऊन, दिशा दिशा भेदून, ते सर्व लोकांना व्यापत असल्यामुळे आणि व्यापवत असल्यामुळे — त्या व्यापण्यावरून ते सर्वव्यापी, ‘महादेव’ आहे.”</p></div></div>
+</div>
+
+<h2>उपनिषद्ब्रह्मयोगिव्याख्या &middot; Upaniṣadbrahmayogin's Vyākhyā</h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the commentary in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत भाष्य</span></div>
+  <div class="deva"><p>द्वितीयः खण्डः तुर्योङ्कारस्य तारकत्वम् देवाश्चेति सन्धत्तां सर्वेभ्यो दुःखभयेभ्यः सन्तारयतीति तारणात्तारः ॥ १ ॥ अभिधेयाभिधानदेववेदजातं पूर्वोक्ततुर्योङ्कारस्य तारकत्वं विष्णुत्वं ब्रह्मत्वं स्वयंप्रकाशत्वं महादेवत्वं च प्रकटयतीत्याह — देवाश्चेति । विश्वविश्वाद्यविकल्पानुगतैकरसान्ताः प्रणवाभिधेयरूपा देवाः चशब्दात् अभिधानरूपा वेदाश्च इति एवं सन्धत्तां सन्दधतां व्यत्ययेनाभिसन्धिं कृतवन्तः । किमिति । यस्तुरीयोङ्कारत्वेनाभिमतः तस्य सर्वदुःखभयान्वितसंसृतिसन्तारणात् स एव तारः ॥ १ ॥ तस्य विष्णुत्वम् सर्वे देवाः संविशन्तीति विष्णुः ॥ २ ॥ किं च — यत्र तुरीयोङ्कारे तुर्यतुर्यविश्वविश्वाद्यविकल्पानुगतैकरसान्ताः सर्वे देवाः तन्मात्रावशेषतया संविशन्तीति स विष्णुः तुरीयोङ्कारः ॥ २ ॥ तस्य ब्रह्मत्वम् सर्वाणि बृहयतीति ब्रह्म ॥ ३ ॥ किं च — यत् स्वातिरिक्ताविद्यापदतत्कार्यजातं ग्रसित्वा स्वमात्रतया बृहयतीति तदपि ब्रह्म ॥ ३ ॥ तस्य स्वयंप्रकाशत्वम् सर्वेभ्योऽन्तःस्थानेभ्यो ध्येयेभ्यः प्रदीपवत् प्रकाशयतीति प्रकाशः ॥ ४ ॥ किं च स्वाज्ञानदृष्टिप्रसक्तसर्वप्राण्यन्तर्बाह्यविकसितकामादिषट्कादिस्वप्रकाश्यध्येयेभ्यः विविक्ततया तत् सर्वं यः प्रदीपवत् प्रकाशयति स्वभास्यकामादिघटाद्यभावे प्रकाशमात्रतया स्वयमवशिष्यत इति च तुरीयोङ्कारः प्रकाशः ॥ ४ ॥ तस्य महादेवत्वम् प्रकाशेभ्यः सदोमित्यन्तः शरीरे विद्युद्वद् द्योतयति मुहुर्मुहुरिति विद्युद्वत् प्रतीयां दिशं भित्त्वा सर्वान् लोकान् व्याप्नोति व्यापयतीति व्यापनाद् व्यापी महादेवः ॥ ५ ॥ किं च स्वान्तःशरीरे स्वप्रकाश्येभ्यः कामादिभ्यो विविक्ततया सदोमिति मुहुर्मुहुर् विषयजातं विद्युद्वद् द्योतयति प्रकाशयति तत् कथं यथा विद्युत् प्रतीयां स्वप्रकाश्यमेघावृतिरूपां दिशं भित्त्वा स्वविषयलोकैकदेशं व्याप्नोति तथा तुरीयोङ्कारः स्वप्रतीतिविषयभूतां प्रतीयां स्वावृतिरूपिणीं मायाख्यां दिशं भित्त्वा स्वादृष्टिविकल्पितसर्वान् लोकान् तदुपलक्षितान्यनन्तकोटिब्रह्माण्डानि सच्चिदानन्दात्मना व्याप्नोति विश्वविराडादिरूपेण वा व्यापयतीति च येन केनाप्येवं व्यापनाद् व्यापी महादेवः तुरीयोङ्कार एवेति सर्वदेवानां वेदानामभिप्रेतोऽर्थः ॥ ५ ॥ इति द्वितीयः खण्डः</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>The Second Khaṇḍa. The Delivering Power (tārakatva) of the Turya-Oṅkāra.</p><p>“And the gods — thus [they resolve]: because it ferries [one] across from all griefs and fears, it is Tāra, from [its] ferrying across.” ॥ 1 ॥ He declares that the aggregate of the named, the names, the gods and the Vedas manifests the turya-Oṅkāra’s power to ferry across, its being Viṣṇu, its being Brahma, its self-luminosity and its being Mahādeva — “devāś ca”: the gods who are the objects denoted by the praṇava, extending down to the one essence pervading the alternatives Viśva and the rest of Viśva, and — by the word “ca” — the Vedas which are its names, thus joined together, made this resolve, [the verb being used] with a change of form. What is it? That which is intended as the turya-Oṅkāra — because it ferries [one] across the saṁsāra beset by all griefs and fears, that alone is Tāra. ॥ 1 ॥</p><p>Its Being Viṣṇu</p><p>“Because all the gods enter into it, it is Viṣṇu.” ॥ 2 ॥ Moreover — because in the turya-Oṅkāra all the gods, extending down to the one essence pervading the alternatives of the turya-turya, Viśva and the rest of Viśva, enter into it, remaining as that alone, it is Viṣṇu — that turya-Oṅkāra. ॥ 2 ॥</p><p>Its Being Brahma</p><p>“Because it makes all things grow, it is Brahma.” ॥ 3 ॥ Moreover — because, having swallowed the aggregate of the effects of the sphere of ignorance other than itself, it makes [all] grow as itself alone, that too is Brahma. ॥ 3 ॥</p><p>Its Self-luminosity</p><p>“Because it illumines, like a lamp, all the objects of meditation stationed within, it is Prakāśa (Light).” ॥ 4 ॥ Moreover — the objects of meditation that it has to illumine: the set of six beginning with desire, unfolded within and without all creatures through the outlook of its own ignorance — all that it illumines like a lamp, standing distinct from them; and in the absence of desire and the rest, the things illumined by it, such as pots, it abides alone as sheer light. Thus the turya-Oṅkāra is Prakāśa. ॥ 4 ॥</p><p>Its Being Mahādeva</p><p>“Distinct from the [things] illumined, ever [sounding] ‘Om’ — thus within the body it flashes again and again like lightning; as lightning, piercing the quarter in which it appears, pervades all the worlds and causes them to be pervaded — from pervading, [it is] the Pervader, Mahādeva.” ॥ 5 ॥ Moreover — within its own body, distinct from desire and the rest that it illumines, ever [as] “Om” it illumines — makes shine — the aggregate of objects again and again like lightning. How is that? As lightning, piercing the quarter that is to be illumined by it, consisting of the covering of clouds, pervades a single part of the world that is its object, so the turya-Oṅkāra, piercing the quarter called Māyā, which is its own covering and the object of its own cognition, pervades all the worlds imagined by its own outlook — the infinite crores of universes indicated by them — as the Self consisting of being, consciousness and bliss, or makes [them] pervaded in the form of Viśva, Virāṭ and the rest. By such pervading in whatever way, the Pervader, Mahādeva, is the turya-Oṅkāra alone — this is the intended meaning of all the gods and the Vedas. ॥ 5 ॥ Thus [ends] the second khaṇḍa.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दुसरा खण्ड. तुर्य-ओंकाराचे तारकत्व.</p><p>“आणि देव — अशा प्रकारे ते एकत्र जुळतात — ते सर्व दुःख व भय यांतून पार नेते म्हणून, पार नेण्यामुळे तो तार आहे.” ॥ १ ॥ अभिधेय, अभिधान, देव व वेद यांचा समूह पूर्वी सांगितलेल्या तुर्य-ओंकाराचे तारकत्व, विष्णुत्व, ब्रह्मत्व, स्वयंप्रकाशत्व आणि महादेवत्व प्रकट करतो, असे तो सांगतो — “देवाश्च”: प्रणवाचे अभिधेय असलेले देव, विश्व-विश्वादी विकल्पांना अनुगत अशा एकरसान्त, आणि — “च” या शब्दामुळे — त्याची अभिधाने असलेले वेद, अशा प्रकारे एकत्र जुळले, व्यत्ययाने अभिसंधी केला. ते कोणते? जो तुर्य-ओंकार म्हणून अभिप्रेत आहे, तोच, सर्व दुःख व भय यांनी युक्त अशा संसृतीतून पार नेत असल्यामुळे, तार आहे. ॥ १ ॥</p><p>त्याचे विष्णुत्व</p><p>“सर्व देव त्यात प्रवेश करतात म्हणून तो विष्णू आहे.” ॥ २ ॥ आणखी — जेथे, तुर्य-ओंकारात, तुर्यतुर्य, विश्व-विश्वादी विकल्पांना अनुगत अशा एकरसान्त सर्व देव, केवळ त्याच रूपाने अवशिष्ट राहून, प्रवेश करतात, म्हणून तो विष्णू आहे — तो तुर्य-ओंकार. ॥ २ ॥</p><p>त्याचे ब्रह्मत्व</p><p>“ते सर्वांना वाढवते म्हणून ते ब्रह्म आहे.” ॥ ३ ॥ आणखी — जे स्वतःहून वेगळ्या अविद्यापदाच्या व त्याच्या कार्यांच्या समूहाला ग्रासून, केवळ स्वतःच्या रूपाने वाढवते, तेही ब्रह्म आहे. ॥ ३ ॥</p><p>त्याचे स्वयंप्रकाशत्व</p><p>“ते आत स्थित असलेल्या सर्व ध्येयांना दीपाप्रमाणे प्रकाशित करते म्हणून तो प्रकाश आहे.” ॥ ४ ॥ आणखी — स्वतःला प्रकाशित करावयाची ध्येये: स्वतःच्या अज्ञानाच्या दृष्टीने उपस्थित झालेली, सर्व प्राण्यांच्या आत व बाहेर विकसित झालेली कामादी षट्कादी — ते सर्व ते दीपाप्रमाणे, त्यांपासून वेगळे राहून, प्रकाशित करते; आणि स्वतःला प्रकाशित करावयाच्या कामादी, घटादी वस्तू नसताना, ते केवळ प्रकाश म्हणून स्वतःच अवशिष्ट राहते. अशा प्रकारे तुर्य-ओंकार प्रकाश आहे. ॥ ४ ॥</p><p>त्याचे महादेवत्व</p><p>“प्रकाशित होणाऱ्यांहून वेगळे, सदैव ‘ॐ’ — अशा प्रकारे शरीराच्या आत ते विजेप्रमाणे पुन्हा पुन्हा चमकते; जशी वीज ती दिसते ती दिशा भेदून सर्व लोकांना व्यापते, व्यापवते — या व्यापण्यामुळे, [तो] व्यापी, महादेव आहे.” ॥ ५ ॥ आणखी — स्वतःच्या शरीराच्या आत, स्वतःला प्रकाशित करावयाच्या कामादींहून वेगळे राहून, सदैव “ॐ” असे ते विषयसमूहाला विजेप्रमाणे पुन्हा पुन्हा द्योतित करते — प्रकाशित करते. ते कसे? जशी वीज, स्वतःला प्रकाशित करावयाची, मेघांच्या आवरणाचे रूप असलेली दिशा भेदून, स्वतःचा विषय असलेल्या लोकांचा एक भाग व्यापते, तसा तुर्य-ओंकार, स्वतःच्या आवरणाचे रूप असलेली, स्वतःच्या प्रतीतीचा विषय असलेली माया नावाची दिशा भेदून, स्वतःच्या दृष्टीने कल्पिलेल्या सर्व लोकांना — त्यांनी उपलक्षित अशा अनंत कोटी ब्रह्मांडांना — सच्चिदानंद आत्म्याने व्यापतो, अथवा विश्व, विराट वगैरे रूपाने व्यापवतो. अशा कोणत्याही प्रकारे व्यापण्यामुळे, व्यापी, महादेव, तुर्य-ओंकारच आहे — हा सर्व देवांचा व वेदांचा अभिप्रेत अर्थ आहे. ॥ ५ ॥ अशा प्रकारे दुसरा खण्ड [संपला].</p></div></div>
+</div>
+<h2>नारायणभट्टदीपिका &middot; Nārāyaṇabhaṭṭa's Dīpikā</h2>
+<div class="bhashya">
+  <div class="bhashya-label"><span class="bl-en lang-en">मूलम् · the Dīpikā in Sanskrit</span><span class="bl-mr lang-mr">मूलम् · संस्कृत दीपिका</span></div>
+  <div class="deva"><p>प्रणवः सर्वान् प्राणान् प्रणामयति नामयति वै ; तस्मात् प्रणवश्चतुर्धावस्थितः(२) इति वेद-देवयोनिः, ध्येयाश्चेति सन्धर्ता सर्वेभ्यो दुःख-भयेभ्यः सन्तारयति ।
+तस्य नामान्तरमाह, प्रणव इति । प्रणवशब्द-निमित्तमाह, सर्वानिति । &#x27;प्रणामः&#x27; नम्रतापादनं, नामनं न्यग्भावापादनम् । चतुर्धा यतोऽवस्थितः, ततश्चतुर्णां वेदानां देवानाञ्च योनिः ; अनेन क्रमेण पूर्वत्रापि वेदाश्चत्वारो देवाश्चत्वार इति पाठेन भवितव्यम् । साम्प्रदायिकैर्निश्चयो विधेयः ।
+किं तद्ध्यानमिति यत् पृष्टं, तदुत्तरं निगमयति, ध्येयाश्चेति । धा धातो रूपं, धातव्याः धारणीयाः पादादयो बुद्ध्या न त्यक्तव्याः ध्यातव्या इत्यर्थः । धारणस्य फलमाह, सन्धर्तेति । &#x27;सन्धर्ता&#x27; एष हि पादादीनां धारयिता तारयति आश्रितान्, स्वस्य किं वक्तव्यम् ।
+तारणात्तानि सर्वाणीति विष्णुः सर्वान् जयति, ब्रह्मावृहत् सर्वकारणानि सम्प्रतिष्ठाप्य ध्यानात् ।
+को ध्याता? इति प्रश्नं ध्यातृ-ब्रह्मा-विष्णु-निर्दर्शनेनोत्तरयति, तारणात्तानीति । &#x27;तारणेन&#x27; आश्रितानां दुःखभयापनयनेन &#x27;धस्तानि&#x27;, धद्मक्षणे निष्ठा, छान्दसो जम्भरभावः, ग्रस्तानि अभिभूतानि दुःखभयानि सर्वाणि &#x27;इति&#x27; हेतोः विष्णुः सर्वान् &#x27;जयति&#x27; अभिभवति दैत्यादीन् । अथवा &#x27;तारणात्&#x27; तारकत्वाद्धेतोः &#x27;तानि&#x27; पादादीनि सर्वाणीति पूर्वोक्तप्रकारेण विष्णुर्ध्यातवानिति शेषः ।
+ध्यानफलमाह, सर्वान् जयतीति । अथ ब्रह्मापि &#x27;अवृहत्&#x27; बृहत्त्वं गतवान्, कस्मात्? &#x27;सर्वकारणानि&#x27; सर्वेन्द्रियाणि &#x27;सम्प्रतिष्ठाप्य&#x27; स्थिरीकृत्य ध्यानात्, विष्णु-ब्रह्मणोर्ध्यानकथनेन तत्फलार्थी ध्याते युक्तं भवति ।
+विष्णुर्मनसि नादान्ते परमात्मनि स्थाप्य ध्येयमीशानं प्रध्यायन्तीशा वा सर्व्वमिदं प्रयुक्तम् ।
+कश्चिद्धेयः? इति चतुर्थमुत्तरयति, विष्णुर्मनसीति । नादान्ते शक्तिद्वारा शान्ते(१) ब्रह्मणि, प्रणवो हि पञ्चकूटात्मकः अकारोकार-मकार-विन्दु-नादात्मकः, तच्च नादान्ते परमात्मस्थाने &#x27;स्थाप्य&#x27; आरोप्य &#x27;ध्येयं&#x27; ध्यानोचितम् ईशानं मनसि विष्णुः &#x27;प्रध्यायन्ति&#x27; प्रध्यायतीत्यर्थः । वचन-व्यत्ययोऽन्येषामपि ईशस्य ध्येयत्वसूचनार्थः ।
+ननु अन्यान् देवानपहाय ईशान एव किमिति ध्येयः? अत आह, ईशा वेति । वा शब्द एवार्थः, ईशैव सर्वमिदं प्रयुक्तं नान्येन ।</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>“The praṇava makes all the breaths bow down — indeed makes them stoop; therefore the praṇava, established fourfold (2), is the source of the Vedas and the gods; and [by the words] ‘and those to be meditated upon’, [it is] the Joiner, who ferries [one] across from all griefs and fears.”</p><p>He states another name of that [praṇava] — “praṇava”: he states the occasioning ground of the word “praṇava” — “sarvān”: “praṇāma” [means] the producing of humility; “nāmana” [means] the producing of lowliness. Since it is established fourfold, it is therefore the source of the four Vedas and of the gods; by this sequence, in the earlier passage too the reading should be “the Vedas are four, the gods are four”. The determination is to be made by those of the tradition.</p><p>That which was asked — “What is that meditation?” — he concludes its answer — “dhyeyāś ca”: [the word is] a form of the root dhā; “dhātavyāḥ” [means] those to be held — the feet and the rest — which are not to be abandoned by the mind, that is, they are to be meditated upon. He states the fruit of the holding — “sandhartā”: this holder of the feet and the rest ferries across those who have taken refuge [in him]; what need be said of himself?</p><p>“Because of the ferrying across, all those [griefs and fears are destroyed]: thus Viṣṇu conquers all; Brahmā grew great, having firmly established all the causes, through meditation.”</p><p>The question “Who is the meditator?” he answers by pointing out the meditators Brahmā and Viṣṇu — “tāraṇāt tāni”: by “tāraṇa” — the removal of grief and fear for those who have taken refuge — “dhastāni” [means] destroyed; [the form is] a niṣṭhā in [the root] dhadma-kṣaṇa [as printed]; the j is a Vedic substitution; [or] “grastāni” [means] overwhelmed — all griefs and fears. For this reason (“iti”) Viṣṇu “conquers” — overcomes — all, the Daityas and the rest. Or else: for the reason of tāraṇa, of being the ferrying-across, “tāni” — all those, the feet and the rest — Viṣṇu meditated upon, in the manner stated before: [the verb] is to be supplied.</p><p>He states the fruit of meditation — “sarvān jayati”: and Brahmā too “avṛhat” — attained greatness. From what? From meditation, “having firmly established” — made steady — “all the causes”, all the senses. By the telling of the meditation of Viṣṇu and Brahmā, it is proper that one who desires their fruit should be a meditator.</p><p>“Viṣṇu, having established [the praṇava] in the mind, at the end of the nāda, in the supreme Self, meditates intensely on Īśāna, the object of meditation; or the Īśas meditate intensely — all this is employed.”</p><p>The fourth [question] — “And who is the object of meditation?” — he answers — “viṣṇur manasi”: at the end of the nāda, in the Brahman that has become calm through the śakti — for the praṇava is of five parts, consisting of a-kāra, u-kāra, ma-kāra, bindu and nāda — having established, that is, having superimposed, [the praṇava] in that place of the supreme Self at the end of the nāda, Viṣṇu “meditates intensely” (pradhyāyanti) on Īśāna, fit to be meditated upon, in the mind — that is, he meditates intensely. The change of number is for the purpose of indicating that Īśa is the object of meditation for others too.</p><p>“But why is Īśāna alone to be meditated upon, setting aside the other gods?” To this he says — “īśā vā”: the word “vā” has the sense of “eva” (only): by Īśa alone is all this employed, not by another.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>“प्रणव सर्व प्राणांना नमवतो — खरोखर खाली झुकवतो; म्हणून प्रणव, चार प्रकारे स्थित (2), वेद आणि देव यांचे उगमस्थान आहे; आणि ‘आणि ध्येय’ [या शब्दांनी], [तो] संधर्ता आहे, जो सर्व दुःख व भय यांतून पार नेतो.”</p><p>तो त्या [प्रणवा]चे दुसरे नाव सांगतो — “प्रणव”: तो “प्रणव” या शब्दाचे निमित्त सांगतो — “सर्वान्”: “प्रणाम” म्हणजे नम्रता निर्माण करणे; “नामन” म्हणजे न्यग्भाव निर्माण करणे. तो चार प्रकारे स्थित असल्यामुळे, म्हणून तो चार वेदांचे आणि देवांचे उगमस्थान आहे; या क्रमाने, आधीच्या भागातही “वेद चार, देव चार” असाच पाठ असावा. निश्चय सांप्रदायिकांनी करावा.</p><p>जे विचारले गेले — “ते ध्यान कोणते?” — त्याच्या उत्तराचा तो निष्कर्ष काढतो — “ध्येयाश्च”: [हे शब्दरूप] धा धातूचे रूप आहे; “धातव्याः” म्हणजे धारण करावयाचे — पाद वगैरे — जे बुद्धीने सोडू नयेत, म्हणजे त्यांचे ध्यान करावे. तो धारणाचे फळ सांगतो — “संधर्ता”: पादादींचा हा धारण करणाराच आश्रितांना तारतो; स्वतःविषयी काय सांगावे?</p><p>“तारणामुळे ती सर्व [दुःखे व भये नष्ट झाली]: अशा प्रकारे विष्णू सर्वांना जिंकतो; ब्रह्मा सर्व कारणांना ध्यानाने दृढ स्थापित करून मोठा झाला.”</p><p>“ध्याता कोण?” या प्रश्नाचे उत्तर तो ध्याते ब्रह्मा व विष्णू यांचा निर्देश करून देतो — “तारणात् तानि”: “तारण” म्हणजे आश्रितांचे दुःख व भय दूर करणे, त्यामुळे “धस्तानि” म्हणजे नष्ट झालेले; [हे रूप] धद्मक्षण [जसे छापले आहे तसे] यातील निष्ठा आहे; ज हा छांदस पर्याय आहे; [अथवा] “ग्रस्तानि” म्हणजे अभिभूत झालेले — सर्व दुःखे व भये. या कारणाने (“इति”) विष्णू सर्वांना — दैत्यादींना — “जिंकतो”, अभिभूत करतो. अथवा: तारणाच्या, तारकत्वाच्या कारणाने, “तानि” — ती सर्व, पाद वगैरे — यांवर विष्णूने आधी सांगितलेल्या प्रकारे ध्यान केले: [क्रियापद] अध्याहृत करावे.</p><p>तो ध्यानाचे फळ सांगतो — “सर्वान् जयति”: आणि ब्रह्मासुद्धा “अवृहत्” — मोठेपणाला पोहोचला. कशामुळे? ध्यानामुळे, “सर्व कारणे” — सर्व इंद्रिये — “दृढ स्थापित करून”, स्थिर करून. विष्णू व ब्रह्मा यांच्या ध्यानाच्या कथनाने, त्यांच्या फळाची इच्छा असणारा ध्याता असणे योग्य ठरते.</p><p>“विष्णू, मनात, नादाच्या अंती, परमात्म्यात [प्रणव] स्थापित करून, ध्येय ईशानाचे प्रकर्षाने ध्यान करतो; अथवा ईश प्रकर्षाने ध्यान करतात — हे सर्व योजले गेले आहे.”</p><p>चौथ्या [प्रश्ना]चे — “आणि ध्येय कोण?” — तो उत्तर देतो — “विष्णुर्मनसि”: नादाच्या अंती, शक्तीद्वारे शांत झालेल्या ब्रह्मात — कारण प्रणव पाच कूटांचा आहे, अकार, उकार, मकार, बिंदू आणि नाद यांनी युक्त — त्या नादान्ताच्या परमात्मस्थानी [प्रणव] स्थापित करून, म्हणजे आरोप करून, विष्णू मनात ध्यानास योग्य अशा ईशानाचे “प्रकर्षाने ध्यान करतो” (प्रध्यायन्ति). वचनाचा व्यत्यय हा ईश इतरांसाठीही ध्येय आहे हे सूचित करण्यासाठी आहे.</p><p>“पण इतर देवांना सोडून ईशानाचेच ध्यान का करावे?” यावर तो म्हणतो — “ईशा वा”: “वा” हा शब्द “एव” (केवळ) या अर्थी आहे: ईशानेच हे सर्व योजले आहे, इतराने नाही.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देवाः</span>
+    <span class="word-iast">devāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. m. of deva</span><span class="bl-mr lang-mr">deva चे प्रथमा अनेकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: devāśceti</span><span class="bl-mr lang-mr">या खण्डात: devāśceti</span></div>
+  <p class="word-meaning lang-en">the gods — with them, per the Vyākhyā, the Vedas as the syllable&#x27;s names; all that the Praṇava denotes and names is meant</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., conjunction</span><span class="bl-mr lang-mr">अव्यय, उभयान्वयी अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: devāśceti</span><span class="bl-mr lang-mr">या खण्डात: devāśceti</span></div>
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., quotative particle</span><span class="bl-mr lang-mr">अव्यय, उद्धरणवाचक निपात</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: devāśceti</span><span class="bl-mr lang-mr">या खण्डात: devāśceti</span></div>
+  <p class="word-meaning lang-en">thus — closes the reported resolve</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संधत्ताम्</span>
+    <span class="word-iast">saṃdhattām</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">impv. 3rd pl. of sam-√dhā, as received</span><span class="bl-mr lang-mr">आज्ञार्थ तृतीय पुरुष अनेकवचन sam-√dhā चे, म्हणून मिळालेले</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: saṃdhattāṃ</span><span class="bl-mr lang-mr">या खण्डात: saṃdhattāṃ</span></div>
+  <p class="word-meaning lang-en">they resolved, they jointly determined — the gods and Vedas settled this meaning of the syllable, per the Vyākhyā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांनी निश्चय केला</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वेभ्यः</span>
+    <span class="word-iast">sarvebhyaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">abl. pl. m./n. of sarva</span><span class="bl-mr lang-mr">sarva चे पंचमी अनेकवचन पुल्लिंगी/नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sarvebhyo</span><span class="bl-mr lang-mr">या खण्डात: sarvebhyo</span></div>
+  <p class="word-meaning lang-en">from all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वांपासून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दुःख</span>
+    <span class="word-iast">duḥkha</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">stem form in compound</span><span class="bl-mr lang-mr">प्रकृती रूप मध्ये समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: duḥkhabhayebhyaḥ</span><span class="bl-mr lang-mr">या खण्डात: duḥkhabhayebhyaḥ</span></div>
+  <p class="word-meaning lang-en">sorrow (in duḥkha-bhaya, sorrows and fears)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुःख (दुःखभयामध्ये)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भयेभ्यः</span>
+    <span class="word-iast">bhayebhyaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">abl. pl. n. of bhaya</span><span class="bl-mr lang-mr">bhaya चे पंचमी अनेकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: duḥkhabhayebhyaḥ</span><span class="bl-mr lang-mr">या खण्डात: duḥkhabhayebhyaḥ</span></div>
+  <p class="word-meaning lang-en">from fears</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भयांपासून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संतारयति</span>
+    <span class="word-iast">saṃtārayati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of sam-√tṝ, causal</span><span class="bl-mr lang-mr">वर्तमानकाळ तृतीय पुरुष एकवचन sam-√tṝ चे, कारणवाचक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: saṃtārayatīti</span><span class="bl-mr lang-mr">या खण्डात: saṃtārayatīti</span></div>
+  <p class="word-meaning lang-en">ferries across, carries over to safety — across the whole sorrow-and-fear-laden round of rebirth, per the Vyākhyā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पार करतो, तरवतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तारणात्</span>
+    <span class="word-iast">tāraṇāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">abl. sg. n. of tāraṇa</span><span class="bl-mr lang-mr">tāraṇa चे पंचमी एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: tāraṇāttāraḥ</span><span class="bl-mr lang-mr">या खण्डात: tāraṇāttāraḥ</span></div>
+  <p class="word-meaning lang-en">from the ferrying across</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तारण्यावरून, पार करण्यावरून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तारः</span>
+    <span class="word-iast">tāraḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: tāraṇāttāraḥ</span><span class="bl-mr lang-mr">या खण्डात: tāraṇāttāraḥ</span></div>
+  <p class="word-meaning lang-en">Tāra — the syllable&#x27;s name: &#x27;the Ferryman&#x27;, because it ferries across</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तार — नाव: पार करणारा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वे</span>
+    <span class="word-iast">sarve</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. pl. m. of sarva</span><span class="bl-mr lang-mr">sarva चे प्रथमा अनेकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sarve</span><span class="bl-mr lang-mr">या खण्डात: sarve</span></div>
+  <p class="word-meaning lang-en">all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संविशन्ति</span>
+    <span class="word-iast">saṃviśanti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd pl. of sam-√viś</span><span class="bl-mr lang-mr">sam-√viś चे वर्तमानकाळ तृतीय पुरुष अनेकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: saṃviśantīti</span><span class="bl-mr lang-mr">या खण्डात: saṃviśantīti</span></div>
+  <p class="word-meaning lang-en">enter into, come to rest in — all gods rest in the turīya-Oṅkāra as in their residue, per the Vyākhyā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रवेश करतात, विसावतात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विष्णुः</span>
+    <span class="word-iast">viṣṇuḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: viṣṇuḥ</span><span class="bl-mr lang-mr">या खण्डात: viṣṇuḥ</span></div>
+  <p class="word-meaning lang-en">Viṣṇu — the syllable&#x27;s name here: because all gods enter it</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विष्णू — येथे अक्षराचे नाव</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वाणि</span>
+    <span class="word-iast">sarvāṇi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. pl. n. of sarva</span><span class="bl-mr lang-mr">sarva चे द्वितीया अनेकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sarvāṇi</span><span class="bl-mr lang-mr">या खण्डात: sarvāṇi</span></div>
+  <p class="word-meaning lang-en">all things</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व गोष्टींना</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बृहयति</span>
+    <span class="word-iast">bṛhayati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of √bṛh, causal</span><span class="bl-mr lang-mr">वर्तमानकाळ तृतीय पुरुष एकवचन √bṛh चे, कारणवाचक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: bṛhayatīti</span><span class="bl-mr lang-mr">या खण्डात: bṛhayatīti</span></div>
+  <p class="word-meaning lang-en">makes grow, swells into fullness — swallowing the whole realm of ignorance and remaining as itself alone, per the Vyākhyā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाढवतो, फुगवतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मा</span>
+    <span class="word-iast">brahmā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of brahman</span><span class="bl-mr lang-mr">brahman चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: brahmā</span><span class="bl-mr lang-mr">या खण्डात: brahmā</span></div>
+  <p class="word-meaning lang-en">Brahmā — the syllable&#x27;s name here: because it makes all things grow</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मा — येथे अक्षराचे नाव</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्तः</span>
+    <span class="word-iast">antaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl./stem form in compound</span><span class="bl-mr lang-mr">अव्यय/प्रकृती रूप मध्ये समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sarvebhyo&#x27;ntasthānebhyo</span><span class="bl-mr lang-mr">या खण्डात: sarvebhyo&#x27;ntasthānebhyo</span></div>
+  <p class="word-meaning lang-en">within (in antaḥ-sthāna, stationed within)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत (अंतःस्थानामध्ये)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्थानेभ्यः</span>
+    <span class="word-iast">sthānebhyaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">abl. pl. n. of sthāna</span><span class="bl-mr lang-mr">sthāna चे पंचमी अनेकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sarvebhyo&#x27;ntasthānebhyo</span><span class="bl-mr lang-mr">या खण्डात: sarvebhyo&#x27;ntasthānebhyo</span></div>
+  <p class="word-meaning lang-en">from the stations, from the places — the inner objects stationed in every being, per the Vyākhyā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्थानांपासून, ठिकाणांपासून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ध्येयेभ्यः</span>
+    <span class="word-iast">dhyeyebhyaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">abl. pl. n. of dhyeya</span><span class="bl-mr lang-mr">dhyeya चे पंचमी अनेकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: dhyeyebhyaḥ</span><span class="bl-mr lang-mr">या खण्डात: dhyeyebhyaḥ</span></div>
+  <p class="word-meaning lang-en">from the objects of meditation — the Adyar apparatus records a manuscript variant dhyāyibhyaḥ here (merge note)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ध्येयांपासून — पाठांतर &#x27;ध्यायिभ्यः&#x27; नोंदवले आहे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रदीप</span>
+    <span class="word-iast">pradīpa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">stem form in compound</span><span class="bl-mr lang-mr">प्रकृती रूप मध्ये समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: pradīpavatprakāśayatīti</span><span class="bl-mr lang-mr">या खण्डात: pradīpavatprakāśayatīti</span></div>
+  <p class="word-meaning lang-en">lamp (in pradīpa-vat, like a lamp)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिवा (प्रदीपवत मध्ये)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वत्</span>
+    <span class="word-iast">vat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., suffix of likeness</span><span class="bl-mr lang-mr">अव्यय, प्रत्यय likeness चे</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: pradīpavatprakāśayatīti</span><span class="bl-mr lang-mr">या खण्डात: pradīpavatprakāśayatīti</span></div>
+  <p class="word-meaning lang-en">-like, as (like a lamp; like lightning)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>-सारखा, -प्रमाणे</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रकाशयति</span>
+    <span class="word-iast">prakāśayati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of pra-√kāś, causal</span><span class="bl-mr lang-mr">वर्तमानकाळ तृतीय पुरुष एकवचन pra-√kāś चे, कारणवाचक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: pradīpavatprakāśayatīti</span><span class="bl-mr lang-mr">या खण्डात: pradīpavatprakāśayatīti</span></div>
+  <p class="word-meaning lang-en">illumines, makes manifest</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकाशित करतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रकाशः</span>
+    <span class="word-iast">prakāśaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: prakāśaḥ</span><span class="bl-mr lang-mr">या खण्डात: prakāśaḥ</span></div>
+  <p class="word-meaning lang-en">Prakāśa, the Luminous — the syllable&#x27;s name: because it illumines, and itself remains as sheer light, per the Vyākhyā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकाश — नाव: प्रकाशक</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रकाशेभ्यः</span>
+    <span class="word-iast">prakāśebhyaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">abl. pl. m./n. of prakāśa</span><span class="bl-mr lang-mr">prakāśa चे पंचमी अनेकवचन पुल्लिंगी/नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: prakāśebhyaḥ</span><span class="bl-mr lang-mr">या खण्डात: prakāśebhyaḥ</span></div>
+  <p class="word-meaning lang-en">for/from the shining ones — those it illumines, distinct from them, per the Vyākhyā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकाशमानांसाठी/पासून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सदा</span>
+    <span class="word-iast">sadā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., adverb</span><span class="bl-mr lang-mr">अव्यय, क्रियाविशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sadomityantaḥ</span><span class="bl-mr lang-mr">या खण्डात: sadomityantaḥ</span></div>
+  <p class="word-meaning lang-en">ever, always</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सदा, नेहमी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ओं</span>
+    <span class="word-iast">oṃ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., the sacred syllable</span><span class="bl-mr lang-mr">अव्यय, पवित्र अक्षर</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sadomityantaḥ</span><span class="bl-mr lang-mr">या खण्डात: sadomityantaḥ</span></div>
+  <p class="word-meaning lang-en">Om — ever sounded within as &#x27;Om&#x27;</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ओं</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शरीरे</span>
+    <span class="word-iast">śarīre</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">loc. sg. n. of śarīra</span><span class="bl-mr lang-mr">śarīra चे सप्तमी एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: śarīre</span><span class="bl-mr lang-mr">या खण्डात: śarīre</span></div>
+  <p class="word-meaning lang-en">in the body</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शरीरात</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विद्युद्</span>
+    <span class="word-iast">vidyud</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">stem form of vidyut in compound</span><span class="bl-mr lang-mr">प्रकृती रूप vidyut चे मध्ये समास</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: vidyudvaddyotayati</span><span class="bl-mr lang-mr">या खण्डात: vidyudvaddyotayati</span></div>
+  <p class="word-meaning lang-en">lightning (in vidyud-vat, like lightning)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वीज (विद्युद्वत मध्ये)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">द्योतयति</span>
+    <span class="word-iast">dyotayati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of √dyut, causal</span><span class="bl-mr lang-mr">वर्तमानकाळ तृतीय पुरुष एकवचन √dyut चे, कारणवाचक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: vidyudvaddyotayati</span><span class="bl-mr lang-mr">या खण्डात: vidyudvaddyotayati</span></div>
+  <p class="word-meaning lang-en">flashes, makes shine forth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चमकतो, झळकवतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुहुर्</span>
+    <span class="word-iast">muhur</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">stem form in compound (reduplication)</span><span class="bl-mr lang-mr">प्रकृती रूप मध्ये समास (reduplication)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: muhurmuhuriti</span><span class="bl-mr lang-mr">या खण्डात: muhurmuhuriti</span></div>
+  <p class="word-meaning lang-en">again (in muhur-muhuḥ, again and again)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुन्हा (मुहुर्मुहुः मध्ये)</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मुहुः</span>
+    <span class="word-iast">muhuḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indecl., adverb</span><span class="bl-mr lang-mr">अव्यय, क्रियाविशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: muhurmuhuriti</span><span class="bl-mr lang-mr">या खण्डात: muhurmuhuriti</span></div>
+  <p class="word-meaning lang-en">again — muhur-muhuḥ: again and again</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुन्हा — मुहुर्मुहुः: पुन्हा पुन्हा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रतीयात्</span>
+    <span class="word-iast">pratīyāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">as received (the Vyākhyā&#x27;s lemma reads pratīyām with accusative)</span><span class="bl-mr lang-mr">म्हणून मिळालेले ( Vyākhyā चे lemma असे वाचतो pratīyām द्वितीया सह)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: vidyudvatpratīyāddiśaṃ</span><span class="bl-mr lang-mr">या खण्डात: vidyudvatpratīyāddiśaṃ</span></div>
+  <p class="word-meaning lang-en">appearing, becoming manifest — as lightning appears in a quarter of the sky</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकट होत</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दिशम्</span>
+    <span class="word-iast">diśam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. sg. f. of diś</span><span class="bl-mr lang-mr">diś चे द्वितीया एकवचन स्त्रीलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: vidyudvatpratīyāddiśaṃ</span><span class="bl-mr lang-mr">या खण्डात: vidyudvatpratīyāddiśaṃ</span></div>
+  <p class="word-meaning lang-en">a quarter, a direction — the covering that is māyā, per the Vyākhyā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिशा</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भित्त्वा</span>
+    <span class="word-iast">bhittvā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">absolutive of √bhid</span><span class="bl-mr lang-mr">√bhid चे पूर्वकालवाचक धातुसाधित</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: bhittvā</span><span class="bl-mr lang-mr">या खण्डात: bhittvā</span></div>
+  <p class="word-meaning lang-en">having pierced, having split through</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भेदून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वान्</span>
+    <span class="word-iast">sarvān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. pl. m. of sarva</span><span class="bl-mr lang-mr">sarva चे द्वितीया अनेकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sarvāṃllokānvyāpnoti</span><span class="bl-mr lang-mr">या खण्डात: sarvāṃllokānvyāpnoti</span></div>
+  <p class="word-meaning lang-en">all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वांना</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लोकान्</span>
+    <span class="word-iast">lokān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">acc. pl. m. of loka</span><span class="bl-mr lang-mr">loka चे द्वितीया अनेकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sarvāṃllokānvyāpnoti</span><span class="bl-mr lang-mr">या खण्डात: sarvāṃllokānvyāpnoti</span></div>
+  <p class="word-meaning lang-en">the worlds</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोकांना</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्याप्नोति</span>
+    <span class="word-iast">vyāpnoti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of vi-√āp</span><span class="bl-mr lang-mr">vi-√āp चे वर्तमानकाळ तृतीय पुरुष एकवचन रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: sarvāṃllokānvyāpnoti</span><span class="bl-mr lang-mr">या खण्डात: sarvāṃllokānvyāpnoti</span></div>
+  <p class="word-meaning lang-en">pervades</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्यापतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्यापयति</span>
+    <span class="word-iast">vyāpayati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pres. 3rd sg. of vi-√āp, causal</span><span class="bl-mr lang-mr">वर्तमानकाळ तृतीय पुरुष एकवचन vi-√āp चे, कारणवाचक</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: vyāpayatīti</span><span class="bl-mr lang-mr">या खण्डात: vyāpayatīti</span></div>
+  <p class="word-meaning lang-en">makes pervaded, spreads through — as world and Virāṭ forms, per the Vyākhyā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्यापवतो</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्यापनात्</span>
+    <span class="word-iast">vyāpanāt</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">abl. sg. n. of vyāpana</span><span class="bl-mr lang-mr">vyāpana चे पंचमी एकवचन नपुंसकलिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: vyāpanādvyāpī</span><span class="bl-mr lang-mr">या खण्डात: vyāpanādvyāpī</span></div>
+  <p class="word-meaning lang-en">from the pervasion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>व्यापण्यावरून</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्यापी</span>
+    <span class="word-iast">vyāpī</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m. of vyāpin</span><span class="bl-mr lang-mr">vyāpin चे प्रथमा एकवचन पुल्लिंगी रूप</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: vyāpanādvyāpī</span><span class="bl-mr lang-mr">या खण्डात: vyāpanādvyāpī</span></div>
+  <p class="word-meaning lang-en">the All-pervading</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वव्यापी</p>
+
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महादेवः</span>
+    <span class="word-iast">mahādevaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">nom. sg. m.</span><span class="bl-mr lang-mr">प्रथमा एकवचन पुल्लिंगी</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this khaṇḍa: mahādevaḥ</span><span class="bl-mr lang-mr">या खण्डात: mahādevaḥ</span></div>
+  <p class="word-meaning lang-en">Mahādeva, the Great God — the syllable&#x27;s name here, closing the series: the intent of all gods and Vedas, per the Vyākhyā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महादेव — मालिकेचा शेवट</p>
+
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The second khaṇḍa defines the fourth syllable by its works. The gods themselves — and with them the Vedas, the syllable&#x27;s own names — are made to pronounce the definitions, so the etymologies carry the weight of a settled resolve: the turīya-Oṅkāra is Tāra because it ferries beings across a world made of sorrow and fear; Viṣṇu because every god comes to rest in it; Brahmā because it swallows the realm of ignorance and makes all things swell into itself; Prakāśa because, like a lamp, it shines on the heart&#x27;s inner objects while itself remaining as sheer light; and Mahādeva because, flashing like lightning within the body, it pierces the covering quarter by quarter and pervades all worlds. The Vyākhyā insists throughout that these are functions of one reality, not a pantheon: the same fourth that is entered by the gods is the meditator&#x27;s own light. The Dīpikā turns the series back onto the first khaṇḍa&#x27;s questions — the holder of the quarters is ferried across; Viṣṇu and Brahmā are shown meditating, so the meditator&#x27;s exemplars are the gods themselves; and the object is Īśāna, placed in the supreme Self at the nāda&#x27;s end, for Īśa alone has employed all this.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दुसरा खंड चौथ्या अक्षराची ओळख त्याच्या कार्यांवरून करून देतो. स्वतः देव — आणि त्यांच्यासह वेद, म्हणजे अक्षराची स्वतःची नावे — या व्याख्या उच्चारतात, त्यामुळे या व्युत्पत्तींना निश्चित निश्चयाचे वजन आहे: तुरीय-ओंकार ‘तार’ आहे कारण तो दुःख आणि भय यांनी बनलेल्या संसारातून जीवांना पार करतो; ‘विष्णू’ आहे कारण प्रत्येक देव त्यात विसावतो; ‘ब्रह्मा’ आहे कारण तो अज्ञानाचे क्षेत्र गिळून सर्व गोष्टींना स्वतःत फुगवतो; ‘प्रकाश’ आहे कारण तो दिव्याप्रमाणे हृदयातील आतील वस्तूंना प्रकाशित करतो आणि स्वतः केवळ प्रकाश म्हणून उरतो; आणि ‘महादेव’ आहे कारण तो शरीरात विजेप्रमाणे चमकून आवरण दिशा-दिशेने भेदतो आणि सर्व लोकांना व्यापतो. व्याख्या सतत आग्रह धरते की ही एकाच तत्त्वाची कार्ये आहेत, देवांचा समूह नव्हे: ज्या चौथ्यात देव प्रवेश करतात तेच ध्यात्याचे स्वतःचे प्रकाशरूप आहे. दीपिका ही मालिका पहिल्या खंडाच्या प्रश्नांकडे वळवते — अंगांना मनात धारण करणारा पार होतो; विष्णू आणि ब्रह्मा स्वतः ध्यान करताना दाखवले आहेत, त्यामुळे ध्यात्याचे आदर्श देवच आहेत; आणि ध्येय म्हणजे नादाच्या शेवटी परमात्म्यात ठेवलेला ईशान, कारण हे सर्व ईशानेच योजले आहे.</p></div>
+
+
+<div class="recnote"><b><span class="bl-en lang-en">Textual note.</span><span class="bl-mr lang-mr">पाठविषयक टीप.</span></b> No renewed frame: the nirukti series — tāra, viṣṇu, brahmā, prakāśa, the all-pervading Mahādeva — continues Atharvan&#x27;s answer. — No substantive wording difference is legible in either print control: the Adyar edition&#x27;s five segments match this khaṇḍa&#x27;s five sentences one for one, and the 1872 gloss expounds the same series in sequence. The Adyar apparatus records a manuscript variant dhyāyibhyaḥ (ms. ka) at s4&#x27;s dhyeyebhyaḥ — an apparatus variant, not a lemma reading; the itx stands. — Dīpikā: the 1872 edition&#x27;s khaṇḍa 2 opens within this khaṇḍa (with the praṇavaḥ passage); its lemmata compress the tāra–viṣṇu–brahmā etymology series relative to the itx mūla. The Dīpikā text printed here runs to just before the lemma brahmā-viṣṇu-rudrendrāḥ samprasūyante, where this site&#x27;s khaṇḍa 3 begins inside the edition&#x27;s khaṇḍa 2 (see khaṇḍa 1&#x27;s note). — The 1872 editor&#x27;s footnotes on the Dīpikā pages covering this khaṇḍa (p. 235, within the edition&#x27;s khaṇḍa 2, and p. 236): p. 235 — (2) घ, चतुर्धावस्थितः । p. 236 — (1) ख, शान्तौ ।</div>
+
+<div class="pagenav"><a href="../khanda-01/khanda-1.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Khaṇḍa 1</span><span class="bl-mr lang-mr">खण्ड 1</span></div></a><a class="next" href="../khanda-03/khanda-3.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Khaṇḍa 3</span><span class="bl-mr lang-mr">खण्ड 3</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Atharvaśikhā Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">अथर्वशिखा उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'atharvasikha-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

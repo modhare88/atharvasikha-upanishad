@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atharvaśikhā Upaniṣad — Khaṇḍa by Khaṇḍa</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.8rem}
+.pillrow .lang-mr,.pillrow .lang-en{margin-top:0}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep{display:none}
+body[data-lang="mr"] .lang-sep{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5}
+.chanda-block{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:1rem 0}
+.chanda-block h2{margin-top:0}
+.chanda-block ul{margin:.5rem 0;padding-left:1.2rem}
+.chanda-block li{margin:.3rem 0}
+.metre-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.metre-table th,.metre-table td{border:1px solid var(--border);padding:.5rem .7rem;text-align:left;vertical-align:top}
+.metre-table th{background:var(--accent-soft);color:var(--accent)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Atharvaśikhā Upaniṣad Study</span><span class="bl-mr lang-mr">अथर्वशिखा उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<h1>अथर्वशिखोपनिषत्</h1>
+<h2 class="catch" style="margin-top:0;border:0;padding:0"><span class="bl-en lang-en">Atharvaśikhā Upaniṣad — Khaṇḍa by Khaṇḍa</span><span class="bl-mr lang-mr">अथर्वशिखा उपनिषद — खण्डानुसार</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The Atharvaśikhā is the Atharvaveda&#x27;s teaching on the syllable Om, and it begins with the four questions that organise everything it says. Paippalāda, Aṅgiras and Sanatkumāra ask Atharvan: what meditation is to be employed at the very beginning? What is that meditation? Who is the meditator? And who is the object of meditation? The answer is a syllable unfolded into a cosmos: Om, the supreme Brahman, four-footed, its four measures mapped onto the worlds, the letters a-u-m and the half-measure, the four Vedas, the gods, the metres and the sacred fires, each with its colour and its presiding deity — and the praṇava at work, raising the breaths upward, dissolving them, and bowing them into the supreme Self. Then the fourth measure is named by its acts, in words the gods themselves resolve: Tāra, the Ferryman across all sorrows and fears; Viṣṇu, into whom all gods enter; Brahmā, who makes all things grow; Prakāśa, the lamp-like Luminous; and the all-pervading Mahādeva, flashing like lightning in the body. Last, the measures become the states of consciousness — waking, dream, deep sleep and the Fourth — and the teaching turns to practice: organs established in the mind, breath established in the mind, breath at the end of the nāda established in the supreme Self, until the object of meditation stands forth as the Cause itself, Śambhu, from whom Brahmā, Viṣṇu, Rudra and Indra are born. Śiva alone is to be meditated on — and the twice-born who has studied this whole Atharvaśikhā is freed from the womb, and released.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अथर्वशिखा म्हणजे &#x27;ओं&#x27; अक्षरावरील अथर्ववेदाचा उपदेश, आणि त्याची सुरुवात ते जे काही सांगते ते सर्व मांडणाऱ्या चार प्रश्नांनी होते. पैप्पलाद, अंगिरा व सनत्कुमार अथर्वणाला विचारतात: अगदी आरंभी कोणते ध्यान योजावे? ते ध्यान काय आहे? ध्याता कोण? आणि ध्यानाचा विषय कोण? उत्तर म्हणजे विश्वात उलगडलेले एक अक्षर: ओं, परब्रह्म, चतुष्पाद, त्याच्या चार मात्रा लोकांवर, अ-उ-म वर्ण व अर्धमात्रेवर, चार वेदांवर, देवांवर, छंदांवर व पवित्र अग्नींवर मांडलेल्या, प्रत्येक तिच्या वर्णासह व अधिदेवतेसह — आणि कार्यरत प्रणव, प्राण वर उचलणारा, ते विलीन करणारा, आणि परमात्म्यात नमवणारा. मग चौथ्या मात्रेला तिच्या कृतींनी नावे दिली जातात, जणू देव स्वतःच ठरवतात अशा शब्दांत: तार, सर्व दुःख व भय यांपलीकडे नेणारा नावाडी; विष्णू, ज्याच्यात सर्व देव प्रवेश करतात; ब्रह्मा, सर्व गोष्टी वाढवणारा; प्रकाश, दिव्यासारखा तेजस्वी; आणि सर्वव्यापी महादेव, शरीरात विजेसारखा चमकणारा. शेवटी, मात्रा चेतनेच्या अवस्था बनतात — जागृत, स्वप्न, सुषुप्ती व चौथी — आणि उपदेश साधनेकडे वळतो: इंद्रिये मनात स्थापित, प्राण मनात स्थापित, प्राण नादाच्या अंती परमात्म्यात स्थापित, शेवटी ध्यानाचा विषय कारण स्वतः म्हणून उभा राहतो, शंभू, ज्याच्यापासून ब्रह्मा, विष्णू, रुद्र व इंद्र जन्मले आहेत. शिवाचेच ध्यान करावे — आणि या संपूर्ण अथर्वशिखेचा अभ्यास केलेला द्विज गर्भातून मुक्त होतो, व सुटतो.</p></div>
+<div class="verse-block">
+  <div class="trans-label">Śānti-mantra · शान्तिमन्त्रः</div>
+  <div class="deva verse-deva" style="font-size:1.25rem;line-height:2">ओं भद्रं कर्णेभिः शृणुयाम देवाः । भद्रं पश्येमाक्षभिर्यजत्राः । स्थिरैरङ्गैस्तुष्टुवांसस्तनूभिर्व्यशेम देवहितं यदायुः । स्वस्ति न इन्द्रो वृद्धश्रवाः । स्वस्ति नः पूषा विश्ववेदाः । स्वस्ति नस्तार्क्ष्यो अरिष्टनेमिः । स्वस्ति नो बृहस्पतिर्दधातु ॥ ओं शान्तिः शान्तिः शान्तिः ॥</div>
+  <div class="verse-iast">oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ | bhadraṃ paśyemākṣabhiryajatrāḥ | sthirairaṅgaistuṣṭuvāṃsastanūbhirvyaśema devahitaṃ yadāyuḥ | svasti na indro vṛddhaśravāḥ | svasti naḥ pūṣā viśvavedāḥ | svasti nastārkṣyo ariṣṭanemiḥ | svasti no bṛhaspatirdadhātu || oṃ śāntiḥ śāntiḥ śāntiḥ ||</div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Om. May we hear with our ears what is auspicious, O gods; may we see with our eyes what is auspicious, O worshipful ones. With firm limbs and bodies, praising, may we reach the life-span that the gods have ordained. May Indra of great fame be well-being for us; may Pūṣan, the knower of all, be well-being for us; may Tārkṣya of the unbroken wheel be well-being for us; may Bṛhaspati bestow well-being on us. Om, peace, peace, peace.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ओं. देवांनो, आम्ही कानांनी शुभ ऐकावे; यज्ञार्हांनो, आम्ही डोळ्यांनी शुभ पाहावे. दृढ अवयव व शरीर यांनी स्तुती करत आम्ही देवांनी ठरवलेले आयुष्य गाठावे. महायशस्वी इंद्र आमच्यासाठी स्वस्ति असो; सर्वज्ञ पूषा आमच्यासाठी स्वस्ति असो; अभंग-चक्र तार्क्ष्य आमच्यासाठी स्वस्ति असो; बृहस्पती आम्हाला स्वस्ति देवो. ओं, शांती, शांती, शांती.</p></div></div>
+  <p class="meta" style="text-align:left;margin-top:.8rem"><span class="lang-en">The śānti of the text as the witnesses carry it, at the head and at the tail: witness A gives the full bhadraṃ karṇebhiḥ — the Atharvaveda śānti — in both places, each time followed by &#x27;oṃ śāntiḥ śāntiḥ śāntiḥ&#x27;; the Adyar edition gives it by pratīka only, and no śānti is legible in the 1872 section. Witness A additionally prefixes a maṅgala verse at its head; in the Adyar edition that verse is the commentator&#x27;s own maṅgala, printed after the first mūla segment — it is presented on the overview page.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>साक्षीदार वाहतात तसा ग्रंथाचा शांतिपाठ, आरंभी व शेवटी: साक्षीदार A संपूर्ण भद्रं कर्णेभिः — अथर्ववेद-शांतिपाठ — दोन्ही ठिकाणी देतो, प्रत्येक वेळी &#x27;ओं शान्तिः शान्तिः शान्तिः&#x27; सह; अडयार आवृत्ती तो केवळ प्रतीकाने देते, आणि 1872 विभागात कोणताही शांतिपाठ वाचता येत नाही. साक्षीदार A अधिक म्हणून आपल्या आरंभी एक मंगलश्लोक जोडतो; अडयार आवृत्तीत तो श्लोक टीकाकाराचा स्वतःचा मंगलश्लोक आहे, पहिल्या मूल-विभागानंतर छापलेला — तो विहंगमदर्शन (overview) पानावर सादर केला आहे.</span></p>
+</div>
+<a class="about-card" href="overview.html">
+  <h3><span class="bl-en lang-en">About this Upaniṣad →</span><span class="bl-mr lang-mr">या उपनिषदाविषयी →</span></h3>
+  <p style="margin:0"><span class="lang-en">The whole text at a glance: where the Atharvaśikhā stands in the Atharvaveda — unanimously, in every witness — among the Śaiva Upaniṣads and in the Muktikā canon (no. 23), its frame of Atharvan questioned by Paippalāda, Aṅgiras and Sanatkumāra, its teaching of the praṇava&#x27;s measures, names and meditation, its three mūla witnesses and the one correction made between them, the sources of this edition, and its two classical commentaries, Upaniṣadbrahmayogin&#x27;s Vyākhyā and Nārāyaṇabhaṭṭa&#x27;s Dīpikā (there is no bhāṣya of Śaṅkara on this Upaniṣad).</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण ग्रंथ एका दृष्टिक्षेपात: अथर्वशिखा अथर्ववेदात कुठे बसते — एकमताने, प्रत्येक साक्षीदारात — शैव उपनिषदांमध्ये व मुक्तिका-सूचीत (क्र. 23), पैप्पलाद, अंगिरा व सनत्कुमार यांनी अथर्वणाला विचारलेली त्याची चौकट, प्रणवाच्या मात्रा, नावे व ध्यान यांचा त्याचा उपदेश, त्याचे तीन मूलपाठ-साक्षीदार व त्यांच्यात केलेली एक दुरुस्ती, या आवृत्तीचे स्रोत, आणि त्याच्या दोन शास्त्रीय टीका, उपनिषद्ब्रह्मयोगींची व्याख्या व नारायणभट्टांची दीपिका (या उपनिषदावर शंकराचार्यांचे भाष्य नाही).</span></p>
+</a>
+
+<a class="ch-card" href="chandas.html">
+  <h3><span class="bl-en lang-en">Metres in this Atharvaśikhā Upaniṣad →</span><span class="bl-mr lang-mr">अथर्वशिखा उपनिषदातील छंद →</span></h3>
+  <div class="deva">छंद</div>
+  <p class="meta"><span class="bl-en lang-en">3 of 3 khaṇḍas carry a verified form · Prose (gadya)</span><span class="bl-mr lang-mr">3 खंडांपैकी 3 साठी पडताळलेले गद्य/पद्य रूप आहे · गद्य</span></p>
+</a>
+<div class="glance"><h3><span class="bl-en lang-en">At a glance</span><span class="bl-mr lang-mr">एका दृष्टिक्षेपात</span></h3><ul><li><span class="bl-en lang-en">3 sections and 3 pages, one for each khaṇḍa. The longest section is Khaṇḍa 1 (1 pages).</span><span class="bl-mr lang-mr">3 विभाग आणि 3 पाने. सर्वांत मोठा विभाग: खंड 1 (1 पाने).</span></li></ul></div>
+<div class="glance"><h3><span class="bl-en lang-en">Where to start</span><span class="bl-mr lang-mr">कुठून सुरुवात करावी</span></h3><ul><li><a href="overview.html"><span class="bl-en lang-en">Overview</span><span class="bl-mr lang-mr">विहंगावलोकन</span></a>: <span class="bl-en lang-en">the text, its place in the Veda, its commentaries and how to read this library.</span><span class="bl-mr lang-mr">ग्रंथ, वेदातील त्याचे स्थान, भाष्ये आणि हे ग्रंथालय कसे वाचावे.</span></li><li><a href="khanda-01/index.html"><span class="bl-en lang-en">First section</span><span class="bl-mr lang-mr">पहिला विभाग</span></a>: <span class="bl-en lang-en">Khaṇḍa 1 — The Four Questions and the Measures of the Praṇava</span><span class="bl-mr lang-mr">खंड 1 — चार प्रश्न आणि प्रणवाच्या मात्रा</span></li></ul></div>
+<h2 class="catch"><span class="bl-en lang-en">The three khaṇḍas — the text's own sections</span><span class="bl-mr lang-mr">तीन खंड — ग्रंथाचे स्वतःचे विभाग</span></h2>
+
+<a class="ch-card" href="khanda-01/index.html">
+  <h3><span class="bl-en lang-en">Khaṇḍa 1 — The Four Questions and the Measures of the Praṇava</span><span class="bl-mr lang-mr">खंड 1 — चार प्रश्न आणि प्रणवाच्या मात्रा</span></h3>
+  <p><span class="lang-en">Three seers ask Atharvan what meditation is, who meditates, and who is meditated on — and the answer expounds Om: four measures, four Vedas, their worlds, gods, colours and fires, and the praṇava that raises and dissolves the breaths.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>तीन ऋषी अथर्वणाला ध्यान काय, ध्याता कोण, व ध्येय कोण असे विचारतात — आणि उत्तर ओं उलगडते: चार मात्रा, चार वेद, त्यांचे लोक, देव, वर्ण व अग्नी, आणि प्राण उचलणारा व विलीन करणारा प्रणव.</span></p>
+</a>
+<a class="ch-card" href="khanda-02/index.html">
+  <h3><span class="bl-en lang-en">Khaṇḍa 2 — The Turya-Oṃkāra: Tāra, Viṣṇu, Brahmā, the Self-Luminous, Mahādeva</span><span class="bl-mr lang-mr">खंड 2 — तुर्य-ओंकार: तार, विष्णू, ब्रह्मा, स्वयंप्रकाश, महादेव</span></h3>
+  <p><span class="lang-en">The gods resolve the names of the fourth Oṃkāra, each earned by its act: the Ferryman across sorrow and fear, the one into whom all gods enter, the maker of all growth, the lamp-like Luminous, the all-pervading Mahādeva.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>देव चौथ्या ओंकाराची नावे ठरवतात, प्रत्येक तिच्या कृतीने मिळवलेले: दुःख व भय यांपलीकडे नेणारा नावाडी, ज्याच्यात सर्व देव प्रवेश करतात तो, सर्व वाढवणारा, दिव्यासारखा तेजस्वी, सर्वव्यापी महादेव.</span></p>
+</a>
+<a class="ch-card" href="khanda-03/index.html">
+  <h3><span class="bl-en lang-en">Khaṇḍa 3 — Born of the Praṇava: The Gods, the Meditation, and Release</span><span class="bl-mr lang-mr">खंड 3 — प्रणवापासून जन्म: देव, ध्यान आणि मुक्ती</span></h3>
+  <p><span class="lang-en">The measures are the states — waking, dream, deep sleep, the Fourth; the meditation is prescribed in three establishments; Brahmā, Viṣṇu, Rudra and Indra are born of the praṇava; and the student of the whole text is released from the womb.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>मात्रा म्हणजे अवस्था — जागृत, स्वप्न, सुषुप्ती, चौथी; ध्यान तीन स्थापनांत सांगितले आहे; ब्रह्मा, विष्णू, रुद्र व इंद्र प्रणवापासून जन्मले आहेत; आणि संपूर्ण ग्रंथाचा अभ्यासक गर्भातून मुक्त होतो.</span></p>
+</a>
+<h2 class="catch"><span class="bl-en lang-en">The 3 khaṇḍas — map of the whole text</span><span class="bl-mr lang-mr">3 खंड — संपूर्ण ग्रंथाचा नकाशा</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The 3 khaṇḍas of the whole text, each its own section — 24 numbered sentences in all. The arc runs from the four questions and the syllable&#x27;s four measures (khaṇḍa 1), through the names of the fourth Oṃkāra (khaṇḍa 2), to the states, the meditation, and the release of the one who studies the whole text (khaṇḍa 3).</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>संपूर्ण ग्रंथाचे 3 खंड, प्रत्येक स्वतःचा विभाग — एकूण 24 क्रमांकित वाक्ये. वळण चार प्रश्न व अक्षराच्या चार मात्रांकडून (खंड 1), चौथ्या ओंकाराच्या नावांतून (खंड 2), अवस्था, ध्यान, आणि संपूर्ण ग्रंथाचा अभ्यास करणाऱ्याच्या मुक्तीकडे (खंड 3) जाते.</p></div>
+<table class="tbl"><tr><th>Khaṇḍa</th><th>First line</th><th>Section</th></tr><tr><td><a href="khanda-01/khanda-1.html"><span class="bl-en lang-en">Khaṇḍa 1</span><span class="bl-mr lang-mr">खण्ड 1</span></a></td><td><span class="deva">ओं अथ हैनं पैप्पलादोऽङ्गिराः सनत्कुमारश्चाथर्वणमुवाच भगवन् किमादौ प्रयुक्तं ध्यानं ध्यायितव्यं किं तद्ध्यानं को वा ध्याता कश्च ध्येयः । स एभ्योथर्वा प्रत्युवाच । ओमित्येतदक्षरमादौ प्रयुक्तं ध्यानं ध्यायितव्यमित्येतदक्षरं परं ब्रह्मास्य पादाश्चत्वारो वेदाश्चतुष्पादिदमक्षरं परं ब्रह्म । पूर्वास्य मात्रा पृथिव्यकारः ऋग्भिरृग्वेदो ब्रह्मा वसवो गायत्री गार्हपत्यः । द्वितीयान्तरिक्षं स उकारः स यजुभिर्यजुर्वेदो विष्णुरुद्रास्त्रिष्टुब्दक्षिणाग्निः । तृतीयः द्यौः स मकारः स सामभिः सामवेदो रुद्रा आदित्या जगत्याहवनीयः । यावसानेऽस्य चतुर्थ्यर्धमात्रा सा सोमलोक ओङ्कारः साथर्वणमन्त्रैरथर्ववेदः संवर्तकोऽग्निर्मरुतो विराडेकर्षिर्भास्वती स्मृता । प्रथमा रक्तपीता महद्ब्रह्म दैवत्या । द्वितीया विद्युमती कृष्णा विष्णुदैवत्या । तृतीया शुभाशुभा शुक्ला रुद्रदैवत्या । यावासानेऽस्य चतुर्थ्यर्धमात्रा सा विद्युमती सर्ववर्णा पुरुषदैवत्या । स एष ह्योङ्कारश्चतुरक्षरश्चतुष्पादश्चतुःशिरश्चतुर्थमात्रः स्थूलमेतद्ध्रस्वदीर्घप्लुत इति ॥ ओं ओं ओं इति त्रिरुक्त्वा चतुर्थः शान्त आत्माप्लुतप्रणवप्रयोगेण समस्तमोमिति प्रयुक्त आत्मज्योतिः सकृदावर्तते सकृदुच्चारितमात्रः स एष ऊर्ध्वमुन्नमयतीत्योङ्कारः । प्राणान्सर्वान्प्रलीयत इति प्रलयः । प्राणान्सर्वान्परमात्मनि प्रणामयतीत्येतस्मात्प्रणवः । चतुर्थावस्थित इति सर्वदेववेदयोनिः सर्ववाच्यवस्तु प्रणवात्मकम् ॥</span></td><td><span class="bl-en lang-en">Khaṇḍa 1 — The Four Questions and the Measures of the Praṇava</span><span class="bl-mr lang-mr">खंड 1 — चार प्रश्न आणि प्रणवाच्या मात्रा</span></td></tr><tr><td><a href="khanda-02/khanda-2.html"><span class="bl-en lang-en">Khaṇḍa 2</span><span class="bl-mr lang-mr">खण्ड 2</span></a></td><td><span class="deva">देवाश्चेति संधत्तां सर्वेभ्यो दुःखभयेभ्यः संतारयतीति तारणात्तारः । सर्वे देवाः संविशन्तीति विष्णुः । सर्वाणि बृहयतीति ब्रह्मा । सर्वेभ्योऽन्तस्थानेभ्यो ध्येयेभ्यः प्रदीपवत्प्रकाशयतीति प्रकाशः । प्रकाशेभ्यः सदोमित्यन्तः शरीरे विद्युद्वद्द्योतयति मुहुर्मुहुरिति विद्युद्वत्प्रतीयाद्दिशं दिशं भित्त्वा सर्वांल्लोकान्व्याप्नोति व्यापयतीति व्यापनाद्व्यापी महादेवः ॥</span></td><td><span class="bl-en lang-en">Khaṇḍa 2 — The Turya-Oṃkāra: Tāra, Viṣṇu, Brahmā, the Self-Luminous, Mahādeva</span><span class="bl-mr lang-mr">खंड 2 — तुर्य-ओंकार: तार, विष्णू, ब्रह्मा, स्वयंप्रकाश, महादेव</span></td></tr><tr><td><a href="khanda-03/khanda-3.html"><span class="bl-en lang-en">Khaṇḍa 3</span><span class="bl-mr lang-mr">खण्ड 3</span></a></td><td><span class="deva">पूर्वास्य मात्रा जागर्ति जागरितं द्वितीया स्वप्नं तृतीया सुषुप्तिश्चतुर्थी तुरीयं मात्रा मात्राः प्रतिमात्रागताः सम्यक्समस्तानपि पादाञ्जयतीति स्वयंप्रकाशः स्वयं ब्रह्म भवतीत्येष सिद्धिकर एतस्माद्ध्यानादौ प्रयुज्यते । सर्व करणोपसंहारत्वाद्धार्यधारणाद्ब्रह्म तुरीयम् । सर्वकरणानि मनसि सम्प्रतिष्ठाप्य ध्यानं विष्णुः प्राणं मनसि सह करणैः सम्प्रतिष्ठाप्य ध्याता रुद्रः प्राणं मनसि सहकरणैर्नादान्ते परमात्मनि सम्प्रतिष्ठाप्य ध्यायीतेशानं प्रध्यायितव्यं सर्वमिदं ब्रह्मविष्णुरुद्रेन्द्रास्ते सम्प्रसूयन्ते सर्वाणि चेन्द्रियाणि सह भूतैर्न कारणं कारणानां ध्याता कारणं तु ध्येयः सर्वैश्वर्यसम्पन्नः शंभुराकाशमध्ये ध्रुवं स्तब्ध्वाधिकं क्षणमेकं क्रतुशतस्यापि चतुःसप्तत्या यत्फलं तदवाप्नोति कृत्स्नमोङ्कारगतिं च सर्वध्यानयोगज्ञानानां यत्फलमोङ्कारो वेद पर ईशो वा शिव एको ध्येयः शिवंकरः सर्वमन्यत्परित्यज्य समस्ताथर्वशिखैतामधीत्य द्विजो गर्भवासाद्विमुक्तो विमुच्यत एतामधीत्य द्विजो गर्भवासाद्विमुक्तो विमुच्यत इत्योंसत्यमित्युपनिषत् ॥</span></td><td><span class="bl-en lang-en">Khaṇḍa 3 — Born of the Praṇava: The Gods, the Meditation, and Release</span><span class="bl-mr lang-mr">खंड 3 — प्रणवापासून जन्म: देव, ध्यान आणि मुक्ती</span></td></tr></table>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Atharvaśikhā Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">अथर्वशिखा उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'atharvasikha-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
